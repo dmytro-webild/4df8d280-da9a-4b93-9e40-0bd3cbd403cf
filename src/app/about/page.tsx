@@ -86,7 +86,7 @@ export default function AboutPage() {
             { text: "See Our Services", href: "/services" },
           ]}
           buttonAnimation="slide-up"
-          imageSrc="http://img.b2bpic.net/free-photo/multi-ethnic-business-team-sitting-table-office-center-speaking-about-project-meeting-broadroom_482257-5077.jpg"
+          imageSrc="http://img.b2bpic.net/free-photo/multi-ethnic-business-team-sitting-table-office-center-speaking-about-project-meeting-broadroom_482257-5077.jpg?_wi=4"
           imageAlt="marketing automation dashboard digital strategy technology interface business growth analytics"
           textPosition="bottom-left"
           showBlur={true}
@@ -101,21 +101,21 @@ export default function AboutPage() {
               id: "01",
               title: "ROI-Focused Mission",
               description: "Every strategy we implement is designed to deliver measurable results—more calls, more orders, more revenue for your business.",
-              imageSrc: "http://img.b2bpic.net/free-photo/navigate-android-touch-wooden-social-illustrative_1421-365.jpg",
+              imageSrc: "http://img.b2bpic.net/free-photo/navigate-android-touch-wooden-social-illustrative_1421-365.jpg?_wi=4",
               imageAlt: "Google Business Profile local search optimization business listing map interface search results",
             },
             {
               id: "02",
               title: "Transparent Partnership",
               description: "We believe in clear communication, honest reporting, and genuine partnership. You'll always know what we're doing and why.",
-              imageSrc: "http://img.b2bpic.net/free-photo/collage-customer-experience-concept_23-2149367144.jpg",
+              imageSrc: "http://img.b2bpic.net/free-photo/collage-customer-experience-concept_23-2149367144.jpg?_wi=4",
               imageAlt: "review management customer feedback ratings stars testimonials reputation",
             },
             {
               id: "03",
               title: "Continuous Innovation",
               description: "We stay ahead of algorithm changes, emerging tools, and market trends to ensure your business remains competitive and visible.",
-              imageSrc: "http://img.b2bpic.net/free-photo/close-up-people-working-from-home_23-2149173354.jpg",
+              imageSrc: "http://img.b2bpic.net/free-photo/close-up-people-working-from-home_23-2149173354.jpg?_wi=4",
               imageAlt: "local SEO optimization keyword strategy search ranking local business citations",
             },
           ]}
