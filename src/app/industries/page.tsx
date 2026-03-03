@@ -86,7 +86,7 @@ export default function IndustriesPage() {
             { text: "Free Audit", href: "/contact" },
           ]}
           buttonAnimation="slide-up"
-          imageSrc="http://img.b2bpic.net/free-photo/multi-ethnic-business-team-sitting-table-office-center-speaking-about-project-meeting-broadroom_482257-5077.jpg"
+          imageSrc="http://img.b2bpic.net/free-photo/multi-ethnic-business-team-sitting-table-office-center-speaking-about-project-meeting-broadroom_482257-5077.jpg?_wi=3"
           imageAlt="marketing automation dashboard digital strategy technology interface business growth analytics"
           textPosition="bottom-left"
           showBlur={true}
@@ -101,21 +101,21 @@ export default function IndustriesPage() {
               id: "01",
               title: "Restaurants & Food Service",
               description: "Drive foot traffic, increase online orders, and build reputation through strategic Google Business Profile optimization and local SEO.",
-              imageSrc: "http://img.b2bpic.net/free-photo/navigate-android-touch-wooden-social-illustrative_1421-365.jpg",
+              imageSrc: "http://img.b2bpic.net/free-photo/navigate-android-touch-wooden-social-illustrative_1421-365.jpg?_wi=3",
               imageAlt: "Google Business Profile local search optimization business listing map interface search results",
             },
             {
               id: "02",
               title: "Local Service Businesses",
               description: "Plumbers, contractors, salons, cleaning services—get more qualified leads through automation and targeted local marketing strategies.",
-              imageSrc: "http://img.b2bpic.net/free-photo/collage-customer-experience-concept_23-2149367144.jpg",
+              imageSrc: "http://img.b2bpic.net/free-photo/collage-customer-experience-concept_23-2149367144.jpg?_wi=3",
               imageAlt: "review management customer feedback ratings stars testimonials reputation",
             },
             {
               id: "03",
               title: "Small & Medium Enterprises",
               description: "Scale your business with intelligent automation, local visibility strategies, and data-driven marketing that generates measurable ROI.",
-              imageSrc: "http://img.b2bpic.net/free-photo/close-up-people-working-from-home_23-2149173354.jpg",
+              imageSrc: "http://img.b2bpic.net/free-photo/close-up-people-working-from-home_23-2149173354.jpg?_wi=3",
               imageAlt: "local SEO optimization keyword strategy search ranking local business citations",
             },
           ]}
