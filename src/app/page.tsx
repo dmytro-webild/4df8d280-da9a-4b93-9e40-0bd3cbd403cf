@@ -89,7 +89,7 @@ export default function HomePage() {
             { text: "See Services", href: "#services" },
           ]}
           buttonAnimation="slide-up"
-          imageSrc="http://img.b2bpic.net/free-photo/multi-ethnic-business-team-sitting-table-office-center-speaking-about-project-meeting-broadroom_482257-5077.jpg"
+          imageSrc="http://img.b2bpic.net/free-photo/multi-ethnic-business-team-sitting-table-office-center-speaking-about-project-meeting-broadroom_482257-5077.jpg?_wi=1"
           imageAlt="marketing automation dashboard digital strategy technology interface business growth analytics"
           textPosition="bottom-left"
           showBlur={true}
@@ -104,21 +104,21 @@ export default function HomePage() {
               id: "01",
               title: "Google Business Profile Optimization",
               description: "Maximize visibility with optimized posts, categories, photos, Q&A management, and service listings to get found by local customers.",
-              imageSrc: "http://img.b2bpic.net/free-photo/navigate-android-touch-wooden-social-illustrative_1421-365.jpg",
+              imageSrc: "http://img.b2bpic.net/free-photo/navigate-android-touch-wooden-social-illustrative_1421-365.jpg?_wi=1",
               imageAlt: "Google Business Profile local search optimization business listing map interface search results",
             },
             {
               id: "02",
               title: "Reputation Management",
               description: "Monitor reviews across platforms and leverage AI-assisted replies to build trust and respond to feedback instantly.",
-              imageSrc: "http://img.b2bpic.net/free-photo/collage-customer-experience-concept_23-2149367144.jpg",
+              imageSrc: "http://img.b2bpic.net/free-photo/collage-customer-experience-concept_23-2149367144.jpg?_wi=1",
               imageAlt: "review management customer feedback ratings stars testimonials reputation",
             },
             {
               id: "03",
               title: "Local SEO",
               description: "Strategic keyword targeting, citation building, and on-page optimization to dominate local search results.",
-              imageSrc: "http://img.b2bpic.net/free-photo/close-up-people-working-from-home_23-2149173354.jpg",
+              imageSrc: "http://img.b2bpic.net/free-photo/close-up-people-working-from-home_23-2149173354.jpg?_wi=1",
               imageAlt: "local SEO optimization keyword strategy search ranking local business citations",
             },
             {
@@ -231,7 +231,7 @@ export default function HomePage() {
             {
               id: "2",
               name: "James Chen",
-              imageSrc: "http://img.b2bpic.net/free-photo/smiling-homosexual-man-official-suit-looking-camera-close-up-shot-happy-gay-getting-dressed-wedding-ceremony-standing-hotel-room-with-his-partner-background-love-emotion-concept_74855-22675.jpg",
+              imageSrc: "http://img.b2bpic.net/free-photo/smiling-homosexual-man-official-suit-looking-camera-close-up-shot-happy-gay-getting-dressed-wedding-ceremony-standing-hotel-room-with-his-partner-background-love-emotion-concept_74855-22675.jpg?_wi=1",
               imageAlt: "business man portrait professional headshot entrepreneur male business professional confident expression",
             },
             {
@@ -243,7 +243,7 @@ export default function HomePage() {
             {
               id: "4",
               name: "David Rodriguez",
-              imageSrc: "http://img.b2bpic.net/free-photo/smiling-homosexual-man-official-suit-looking-camera-close-up-shot-happy-gay-getting-dressed-wedding-ceremony-standing-hotel-room-with-his-partner-background-love-emotion-concept_74855-22675.jpg",
+              imageSrc: "http://img.b2bpic.net/free-photo/smiling-homosexual-man-official-suit-looking-camera-close-up-shot-happy-gay-getting-dressed-wedding-ceremony-standing-hotel-room-with-his-partner-background-love-emotion-concept_74855-22675.jpg?_wi=2",
               imageAlt: "male business portrait professional headshot entrepreneur business man confident expression",
             },
             {
@@ -255,7 +255,7 @@ export default function HomePage() {
             {
               id: "6",
               name: "Michael Thompson",
-              imageSrc: "http://img.b2bpic.net/free-photo/smiling-homosexual-man-official-suit-looking-camera-close-up-shot-happy-gay-getting-dressed-wedding-ceremony-standing-hotel-room-with-his-partner-background-love-emotion-concept_74855-22675.jpg",
+              imageSrc: "http://img.b2bpic.net/free-photo/smiling-homosexual-man-official-suit-looking-camera-close-up-shot-happy-gay-getting-dressed-wedding-ceremony-standing-hotel-room-with-his-partner-background-love-emotion-concept_74855-22675.jpg?_wi=3",
               imageAlt: "professional man portrait business headshot entrepreneur male business professional confident expression",
             },
           ]}
