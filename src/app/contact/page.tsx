@@ -86,7 +86,7 @@ export default function ContactPage() {
             { text: "Send Us A Message", href: "#contact" },
           ]}
           buttonAnimation="slide-up"
-          imageSrc="http://img.b2bpic.net/free-photo/multi-ethnic-business-team-sitting-table-office-center-speaking-about-project-meeting-broadroom_482257-5077.jpg"
+          imageSrc="http://img.b2bpic.net/free-photo/multi-ethnic-business-team-sitting-table-office-center-speaking-about-project-meeting-broadroom_482257-5077.jpg?_wi=5"
           imageAlt="marketing automation dashboard digital strategy technology interface business growth analytics"
           textPosition="bottom-left"
           showBlur={true}
